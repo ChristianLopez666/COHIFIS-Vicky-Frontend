@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COHIFIS - Soluciones Financieras</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 20px; text-align: center; }
+        .hidden { display: none; }
+        .formulario-vicky { max-width: 400px; margin: 20px auto; display: flex; flex-direction: column; gap: 10px; }
+        input, button { padding: 10px; font-size: 16px; }
+        button { background-color: #0056b3; color: white; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <div id="vicky-interface">
+        <h1 id="titulo-oferta">Bienvenido a COHIFIS</h1>
+        <p id="descripcion-oferta">Selecciona el producto que mejor se adapte a tus necesidades.</p>
+        
+        <div id="contenedor-formulario" class="hidden formulario-vicky">
+            <input type="text" id="lead-name" placeholder="Tu Nombre Completo" required>
+            <input type="tel" id="lead-phone" placeholder="Tu Teléfono (10 dígitos)" required>
+            <button id="btn-enviar" onclick="enviarDatosAlCerebro()">Solicitar Asesoría</button>
+            <p id="mensaje-estado"></p>
+        </div>
+    </div>
+
+    <script src="vicky-core.js"></script>
+</body>
+</html>
